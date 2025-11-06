@@ -1,0 +1,418 @@
+/*---------------------------------- SWITCH ----------------------------------*/
+.switch {
+    width: 60px;
+    height: 30px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    border-radius: 100px;
+    border: #333 solid 2px;
+    background-color: #132b41;
+}
+
+.switch i {
+    font-size: 1rem;
+    color: #fdc21c;
+}
+
+.menu-options li:last-child::before {
+    content: "";
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    background-color: #fff;
+    border: solid thin #000;
+    left: 0;
+    right: unset;
+}
+
+.menu-options li:last-child.active::before {
+    right: 0;
+    left: unset;
+    border: solid thin #fff;
+}
+
+/*------------ MODO OSCURO LANDING -----------*/
+body.active.landingpage{
+    background-color: #000 !important
+}
+
+body.active.landingpage #logo{
+    color: #000000;
+}
+
+body.active.landingpage .navbar {
+  background-color: rgba(255, 255, 255, 0.98) !important;
+    margin: fixed;
+}
+
+body.active.landingpage .productos img{
+  box-shadow: 3.5px 3.5px 9px rgba(255, 249, 249, 0.5);
+}
+
+body.active.landingpage .banner-imgs img{
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.582);
+}
+
+body.active.landingpage .productos figure figcaption {
+  background-color: #f4ecbb;
+}
+
+body.active.landingpage .card {
+  background-color: #f4ecbb;
+}
+
+body.active.landingpage .card i {
+  color: #000000 ;
+}
+
+body.active.landingpage .card h4 {
+  color: #000000 ;
+}
+
+body.active.landingpage .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.landingpage button{
+    background-color: #f5f6f7;
+    color: #000;
+}
+
+body.active.landingpage .tabla-contenido h2{
+    color: black;
+}
+
+body.active.landingpage h2{
+    color: white;
+}
+
+body.active.landingpage hr{
+    border: white 1px solid;
+}
+
+body.active.landingpage .footer {
+  background-color: white;
+}
+
+body.active.landingpage .footer h4 {
+  color: #000;
+}
+
+body.active.landingpage .footer a, p{
+  color: #000
+}
+
+body.active.landingpage .copy{
+  color: #000;
+  font-weight: bold;
+}
+
+/*------------ MODO OSCURO CATALOGO -----------*/
+body.active.catalogo{
+    background-color: #000 ;
+}
+
+body.active.catalogo .navbar{
+    background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+body.active.catalogo .navbar h1{
+    color: #000000;
+    margin-left: 20px;
+}
+
+body.active.catalogo .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.catalogo .titulos{
+    color: white;
+}
+
+body.active.catalogo .tabla-collares figure {
+  background-color: #f4ecbb;
+  border: 2px solid #fff; 
+  box-shadow: 0 4px 12px rgba(24, 169, 169, 0.537); 
+}
+
+body.active.catalogo .tabla-collares figcaption {
+    color: rgb(0, 0, 0);
+}
+
+body.active.catalogo .tabla-collares figure button {
+  background-color: #cac6c6;
+  color: #030303;
+  border: 1px solid #fff;
+}
+
+body.active.catalogo .footer {
+  background-color: white;
+}
+
+body.active.catalogo .footer h4 {
+  color: #000;
+}
+
+body.active.catalogo .footer a, p{
+  color: #000
+}
+
+body.active.catalogo .copy_catalogo{
+  color: #000;
+  font-weight: bold;
+}
+
+
+/*------------ MODO OSCURO CARRITO -----------*/
+body.active.carrito{
+    background-color: #000 ;
+}
+
+
+body.active.carrito .navbar{
+   background-color: rgba(255, 255, 255, 0.98) !important;
+}
+
+body.active.carrito .navbar h1{
+    color: #000000;
+    margin-left: 20px;
+}
+
+body.active.carrito .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.carrito  h2{
+    color: #ffffff;
+}
+
+body.active.carrito  h4{
+    color: #000000;
+}
+
+body.active.carrito p{
+    color: #020202;
+}
+
+body.active.carrito .img_regalo {
+  filter: brightness(0) invert(1);
+}
+body.active.carrito .carrito-item{
+    background-color: #f4ecbb;
+     border: 2px solid rgb(255, 255, 255);
+    box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.436);
+}
+
+body.active.carrito button{
+  background-color: #8db6d7;
+}
+
+body.active.carrito .carrito-item .delete{
+  background-color: #de7575;
+}
+
+body.active.carrito .footer {
+  background-color: white;
+}
+
+body.active.carrito .footer h4 {
+  color: #000;
+}
+
+body.active.carrito .footer a, p{
+  color: #000
+}
+body.active.carrito .copy{
+  color: #000;
+  font-weight: bold;
+}
+
+/*------------ MODO OSCURO WISHLIST -----------*/
+body.active.wishlist{
+  background-color: #000 !important;
+}
+
+body.active.wishlist .navbar{
+   background-color: rgba(255, 255, 255, 0.98) !important;
+  color: black !important;
+}
+body.active.wishlist .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.wishlist h2{
+  color: white;
+}
+
+body.active.wishlist .wishlist-table{
+  background-color: #f4ecbb;
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.436); 
+}
+
+body.active.wishlist .wishlist-table td,th{
+    color: black;
+}
+
+body.active.wishlist .img_regalo{
+  filter: brightness(0) invert(1);
+}
+
+body.active.wishlist .footer {
+  background-color: white;
+}
+
+body.active.wishlist .footer h4 {
+  color: #000;
+}
+
+body.active.wishlist .footer a, p{
+  color: #000
+}
+
+body.active.wishlist .copy{
+  color: #000;
+  font-weight: bold;
+}
+
+/*------------ MODO OSCURO USUARIO -----------*/
+body.active.usuario{
+  background-color: #000;
+}
+body.active.usuario .navbar{
+   background-color: rgba(255, 255, 255, 0.98) !important;
+  color: black !important;
+}
+
+body.active.usuario .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.usuario .footer {
+  background-color: white;
+}
+
+body.active.usuario .footer h4 {
+  color: #000;
+}
+
+body.active.usuario .footer a, p{
+  color: #000
+}
+body.active.usuario .copy{
+  color: #000;
+  font-weight: bold;
+}
+
+body.active.usuario .perfil-card{
+  background-color: #f4ecbb;
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.436); 
+}
+
+body.active.usuario .perfil-card h2{
+  color: rgb(21, 21, 21);
+}
+
+body.active.usuario .perfil-card p{
+  color: rgb(0, 0, 0);
+}
+
+body.active.usuario .card{
+  background-color: #f4ecbb;
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.436); 
+}
+
+body.active.usuario .usuario-opciones h3{
+  color: rgb(0, 0, 0);
+}
+
+body.active.usuario .usuario-opciones p{
+  color: rgb(0, 0, 0);
+}
+
+/*------------ MODO OSCURO NOSOTROS -----------*/
+body.active.nosotros{
+  background-color: #000 !important;
+}
+body.active.nosotros .navbar{
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  color: black !important;
+}
+
+body.active.nosotros .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.nosotros section{
+  background-color: #f4ecbb;
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.253); 
+  color: rgb(0, 0, 0);
+}
+
+body.active.nosotros section p{
+  color: rgb(0, 0, 0);
+}
+
+body.active.nosotros section .quote{
+  color: rgb(0, 0, 0);
+}
+
+body.active.nosotros .footer {
+  background-color: white;
+}
+
+body.active.nosotros .footer h4 {
+  color: #000;
+}
+
+body.active.nosotros .footer a, p{
+  color: #000
+}
+body.active.nosotros .copy{
+  color: #000;
+  font-weight: bold;
+}
+
+/*------------ MODO OSCURO REFERENCIAS -----------*/
+body.active.referencias{
+  background-color: #000 !important;
+}
+body.active.referencias .navbar{
+  background-color: rgba(255, 255, 255, 0.98) !important;
+  color: black !important;
+}
+
+body.active.referencias .icono {
+  filter: brightness(0) saturate(100%);
+}
+
+body.active.referencias h2{
+  color: #ffffff;
+}
+
+body.active.referencias .img_testimonio{
+  box-shadow: 3.5px 3.5px 9px rgba(255, 255, 255, 0.253); 
+}
+
+body.active.referencias .titulo{
+  color: #ffffff;
+}
+
+body.active.referencias .footer {
+  background-color: white;
+}
+
+body.active.referencias .footer h4 {
+  color: #000;
+}
+
+body.active.referencias .footer a, p{
+  color: #000
+}
+body.active.referencias .copy{
+  color: #000;
+  font-weight: bold;
+}

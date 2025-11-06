@@ -1,0 +1,419 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #e0e0e0;
+}
+
+/*--------------------------------------------- Barra de navegación ----------------------------------------------- */
+#titulo {
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #000;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 105px;
+  flex-wrap: wrap;
+}
+
+#logo {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.iconos {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.icono {
+  width: 35px;
+  height: 35px;
+  filter: invert(1);
+  transition: transform 0.3s ease;
+}
+
+.icono:hover {
+  transform: scale(1.1);
+}
+
+/*---------------------------------------------------------------------------*/
+
+.sidebar {
+  height: 100%;
+  width: 0; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(180deg, #1f1f1f, #0d0d0d);
+  color: #f5f5f5;
+  overflow-x: hidden;
+  transition: 0.4s ease;
+  padding-top: 70px;
+  z-index: 1000;
+  box-shadow: 3px 0 15px rgba(0, 0, 0, 0.5);
+  font-family: 'Poppins', sans-serif;
+  border-right: 2px solid #535250;
+}
+
+/* Enlaces */
+.sidebar a {
+  padding: 12px 35px;
+  text-decoration: none;
+  font-size: 13px;
+  color: #ddd;
+  display: block;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+  color: #ffcc70;
+  background-color: rgba(255, 204, 112, 0.1);
+  border-left: 3px solid #ffcc70;
+  transform: translateX(5px);
+}
+
+/* Botón de cerrar (tachita) */
+.sidebar .closebtn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 32px;
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar .closebtn:hover {
+  color: #ffcc70;
+}
+
+/* Títulos dentro del sidebar */
+.sidebar h4 {
+  color: #ffcc70;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 20px 30px 10px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+}
+
+/* Switch de modo */
+.menu-options {
+  list-style: none;
+  padding: 0 30px;
+  margin: 0;
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #2b2b2b;
+  padding: 8px 14px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.switch:hover {
+  background: #3b3b3b;
+}
+
+.switch i {
+  color: #ffcc70;
+  font-size: 1.3rem;
+}
+
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #ffcc70;
+  border-radius: 3px;
+}
+.sidebar::-webkit-scrollbar-track {
+  background-color: #1a1a1a;
+}
+
+
+
+/*---------------------------------------------------------------------------*/
+
+/* TITULOS */
+.titulos {
+  text-align: center;
+  font-size: xx-large;
+  font-family: 'Times New Roman', Times, serif;
+  color: #000000;
+}
+
+/* GRID RESPONSIVE */
+.tabla-collares {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+  text-align: center;
+}
+
+/* FIGURE */
+.tabla-collares figure {
+  position: relative;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+}
+
+.tabla-collares figure:hover {
+  transform: scale(1.03);
+}
+
+/* IMAGEN */
+.img_collares {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* CAPTION */
+.tabla-collares figcaption {
+  text-align: center;
+  color: #fff;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* BOTON + (abajo derecha) */
+.overlay-icon {
+  position: absolute;
+  bottom: 93px;
+  right: 15px;
+  width: 45px;
+  height: 45px;
+  font-size: 24px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background-color: #f19d1f;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.overlay-icon:hover {
+  transform: scale(1.15);
+  background: #d4af37;
+}
+
+/* BOTON CORAZON (arriba izquierda) */
+.overlay-corazon {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.overlay-corazon img {
+  width: 60%;
+  height: auto;
+}
+
+.overlay-corazon:hover {
+  transform: scale(1.15);
+  background: #d4af37;
+}
+
+/* SCROLL MARGIN PARA ANCLAS */
+section, hr, h2 {
+  scroll-margin-top: 80px;
+}
+
+/* MEDIA QUERIES PARA AJUSTES FINOS */
+@media screen and (max-width: 1024px) {
+  .img_collares {
+    height: 180px;
+  }
+
+  .tabla-collares figure {
+  position: relative;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+}
+}
+
+@media screen and (max-width: 768px) {
+  .img_collares {
+    height: 160px;
+  }
+  .tabla-collares figure {
+  position: relative;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+  width: 150px;
+}
+}
+
+@media screen and (max-width: 480px) {
+  .img_collares {
+    height: 140px;
+  }
+
+  .tabla-collares figure {
+  position: relative;
+  background-color: #000;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease;
+  width: 50px;
+}
+}
+
+
+/* --------------------------------------------------- FOOTER ---------------------------------------------------*/
+.footer {
+  background: black;
+  color: white;
+  padding: 3%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.copy_catalogo{
+  color: #ffffff;
+}
+.footer h4 {
+  color: #ffffff;         
+  margin-bottom: 8px;
+}
+
+.div_con{
+    text-align: center;
+}
+.logos{
+    width:30px; 
+    margin:0 5px;
+}
+
+.logos_a {
+  display: inline-block;
+  margin-right: 10px; 
+}
+
+.footer a {
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+  color: #fff8da;
+}
+
+/*---------------------------------RESPONSIVE------------------------------*/
+
+/* Tablets (pantallas medianas, menos de 1024px) */
+@media (max-width: 1024px) {
+  .barra-navegacion {
+    padding: 10px 20px;
+  }
+
+  .iconos {
+    margin-left: 200px; /* reducimos el margen */
+    gap: 15px;
+  }
+
+  .img_collares {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+/* Celulares grandes (menos de 768px) */
+@media (max-width: 768px) {
+  .barra-navegacion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .iconos {
+    margin-left: 0;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .tabla-collares {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .img_collares {
+    width: 150px;
+    height: 150px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+/* Celulares chicos (menos de 480px) */
+@media (max-width: 480px) {
+  .titulos {
+    font-size: 1.5rem;
+  }
+
+  .tabla-collares {
+    grid-template-columns: 1fr; /* una sola columna */
+  }
+
+  .img_collares {
+    width: 130px;
+    height: 130px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+
+  .footer a {
+    display: block;
+    margin: 5px 0;
+  }
+}

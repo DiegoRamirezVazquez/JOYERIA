@@ -1,0 +1,359 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0e0e0;
+
+}
+
+/*--------------------------------------------- Barra de navegación ----------------------------------------------- */
+#titulo {
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #000;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 105px;
+  flex-wrap: wrap;
+}
+
+#logo {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.iconos {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.icono {
+  width: 35px;
+  height: 35px;
+  filter: invert(1);
+  transition: transform 0.3s ease;
+}
+
+.icono:hover {
+  transform: scale(1.1);
+}
+
+
+/*---------------------------------------*/
+
+.sidebar {
+  height: 100%;
+  width: 0; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(180deg, #1f1f1f, #0d0d0d);
+  color: #f5f5f5;
+  overflow-x: hidden;
+  transition: 0.4s ease;
+  padding-top: 70px;
+  z-index: 1000;
+  box-shadow: 3px 0 15px rgba(0, 0, 0, 0.5);
+  font-family: 'Poppins', sans-serif;
+  border-right: 2px solid #535250;
+}
+
+/* Enlaces */
+.sidebar a {
+  padding: 12px 35px;
+  text-decoration: none;
+  font-size: 13px;
+  color: #ddd;
+  display: block;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+  color: #ffcc70;
+  background-color: rgba(255, 204, 112, 0.1);
+  border-left: 3px solid #ffcc70;
+  transform: translateX(5px);
+}
+
+/* Botón de cerrar (tachita) */
+.sidebar .closebtn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 32px;
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar .closebtn:hover {
+  color: #ffcc70;
+}
+
+/* Títulos dentro del sidebar */
+.sidebar h4 {
+  color: #ffcc70;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 20px 30px 10px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+}
+
+/* Switch de modo */
+.menu-options {
+  list-style: none;
+  padding: 0 30px;
+  margin: 0;
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #2b2b2b;
+  padding: 8px 14px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.switch:hover {
+  background: #3b3b3b;
+}
+
+.switch i {
+  color: #ffcc70;
+  font-size: 1.3rem;
+}
+
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: #ffcc70;
+  border-radius: 3px;
+}
+.sidebar::-webkit-scrollbar-track {
+  background-color: #1a1a1a;
+}
+
+
+
+
+/*---------------------------------------------------------------------------*/
+
+.usuario-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .perfil-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+
+    .perfil-card img.avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #2196F3;
+    }
+
+    .perfil-card h2 {
+      margin: 10px 0;
+      font-size: 24px;
+      color: #333;
+    }
+
+    .perfil-card p {
+      margin: 5px 0;
+      color: #666;
+    }
+
+    .perfil-card .acciones {
+      margin-top: 15px;
+    }
+
+    .perfil-card .acciones button {
+      background: #2196F3;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .perfil-card .acciones button.logout {
+      background: #ff4d4d;
+    }
+
+    .perfil-card .acciones button:hover {
+      transform: scale(1.1);
+    }
+
+    .usuario-opciones {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .usuario-opciones .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .usuario-opciones .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .usuario-opciones .card img {
+      width: 50px;
+      margin-bottom: 10px;
+    }
+
+    .usuario-opciones .card h3 {
+      font-size: 18px;
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .usuario-opciones .card p {
+      font-size: 14px;
+      color: #666;
+    }
+/*----------------------------------------------------------------*/
+.footer {
+  background: black;
+  color: white;
+  padding: 3%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.copy{
+  color: #ffffff;
+}
+.footer h4 {
+  color: #ffffff;         
+  margin-bottom: 8px;
+}
+
+.div_con{
+    text-align: center;
+}
+.logos{
+    width:30px; 
+    margin:0 5px;
+}
+
+.logos_a {
+  display: inline-block;
+  margin-right: 10px; 
+}
+
+.footer a {
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+  color: #fff8da;
+}
+
+/*---------------------------------RESPONSIVE------------------------------*/
+
+/* Tablets (pantallas medianas, menos de 1024px) */
+@media (max-width: 1024px) {
+  .barra-navegacion {
+    padding: 10px 20px;
+  }
+
+  .iconos {
+    margin-left: 200px; /* reducimos el margen */
+    gap: 15px;
+  }
+
+  .img_collares {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+/* Celulares grandes (menos de 768px) */
+@media (max-width: 768px) {
+  .barra-navegacion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .iconos {
+    margin-left: 0;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .tabla-collares {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .img_collares {
+    width: 150px;
+    height: 150px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+/* Celulares chicos (menos de 480px) */
+@media (max-width: 480px) {
+  .titulos {
+    font-size: 1.5rem;
+  }
+
+  .tabla-collares {
+    grid-template-columns: 1fr; /* una sola columna */
+  }
+
+  .img_collares {
+    width: 130px;
+    height: 130px;
+  }
+
+  .footer {
+    padding: 20px;
+  }
+
+  .footer a {
+    display: block;
+    margin: 5px 0;
+  }
+}
